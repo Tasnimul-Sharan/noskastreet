@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+:root {
+  --background: #ffffff;
+  --foreground: #151515;
+  --muted: #6f6a63;
+  --line: #e7e1d8;
+  --accent: #231f20;
+  --accent-strong: #8f2637;
+  --ink: #101114;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* @font-face {
+  font-family: "Amsterdam Four_ttf";
+  src: url("/fonts/AmsterdamFour.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+} */
+
+@font-face {
+  font-family: "Amsterdam";
+  src: url("/font/Amsterdam.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #ffffff;
+  color: #151515;
+}
+
+html.dark {
+  background: #ffffff;
+  color: #151515;
+}
+
+body {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #151515;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+}
+
+#__next {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #151515;
+}
+
+:where(a, button) {
+  color: inherit;
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: 0;
+}
+
+:where(input, select, textarea) {
+  color: #151515;
+}
+
+select,
+input,
+textarea {
+  background-color: #ffffff;
+}
+
+:where(
+  .bg-white,
+  .bg-off_white,
+  .bg-cream,
+  .bg-\[\#fbfaf8\],
+  .bg-\[\#f3eee7\],
+  .bg-\[\#f5eee5\]
+) {
+  color: #151515;
+}
+
+:where(
+  .bg-\[\#151515\],
+  .bg-\[\#171412\],
+  .bg-\[\#211d19\],
+  .bg-\[\#231f20\],
+  .bg-secondary
+) {
+  color: #ffffff;
+}
+
+.text-white,
+.text-white *,
+.light-readable .text-white,
+.light-readable .text-white * {
+  color: #ffffff !important;
+}
+
+.text-white .admin-nav-active,
+.text-white .admin-nav-active * {
+  color: #231f20 !important;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: #ffe2e6;
+  color: #6d1624;
+}
+
+.surface-line {
+  border-color: var(--line);
+}
+
+.focus-ring {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 3px rgba(35, 31, 32, 0.24);
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.cart-scroll {
+  scrollbar-color: #231f20 #eee7dd;
+  scrollbar-width: thin;
+}
+
+.cart-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.cart-scroll::-webkit-scrollbar-track {
+  background: #eee7dd;
+  border-radius: 999px;
+}
+
+.cart-scroll::-webkit-scrollbar-thumb {
+  background: #231f20;
+  border-radius: 999px;
+}
+
+.cart-scroll::-webkit-scrollbar-thumb:hover {
+  background: #8f2637;
+}
+
+.shop-shadow {
+  box-shadow: 0 24px 80px rgba(24, 21, 18, 0.12);
+}
+
+.light-readable {
+  color: #151515 !important;
+}
+
+.light-readable
+  :where(
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    span,
+    a,
+    button,
+    label,
+    input,
+    select,
+    textarea,
+    option,
+    small,
+    strong,
+    div
+  ) {
+  color: #151515 !important;
+}
+
+.light-readable .readable-muted,
+.light-readable .readable-muted * {
+  color: #514c45 !important;
+}
+
+.light-readable .readable-soft,
+.light-readable .readable-soft * {
+  color: #6f6a63 !important;
+}
+
+.light-readable .readable-accent,
+.light-readable .readable-accent * {
+  color: #231f20 !important;
+}
+
+.light-readable .readable-white,
+.light-readable .readable-white * {
+  color: #ffffff !important;
+}
+
+.noska-home-mark {
+  width: 22rem;
+  max-width: 100%;
+}
+
+.noska-home-mark--panel img {
+  max-height: 38vh;
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .noska-home-mark {
+    width: 36rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .noska-home-mark {
+    width: 54rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .noska-home-mark {
+    width: 66rem;
+  }
+}
