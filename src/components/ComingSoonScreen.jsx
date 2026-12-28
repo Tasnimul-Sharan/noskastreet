@@ -51,7 +51,7 @@ export function ComingSoonScreen() {
                 fontFamily: 'Georgia, "Times New Roman", Times, serif',
               }}
             >
-              Coming Soon.....
+              Coming Soon...
             </h1>
 
             <p
@@ -71,10 +71,7 @@ export function ComingSoonScreen() {
         </section>
 
         {/* Symmetric bottom spacer so the center text sits at true optical center */}
-        <div
-          aria-hidden="true"
-          className="h-16 pb-7 sm:h-24 sm:pb-10"
-        />
+        <div aria-hidden="true" className="h-16 pb-7 sm:h-24 sm:pb-10" />
       </main>
     </>
   );
